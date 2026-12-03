@@ -9,10 +9,10 @@ int main() {
     FILE* psFile;
     unsigned long targetAddr = 0x400890;
     int buffer;
+    char name[] = "Vincent and Rashmiya";
 
     psFile = fopen("dataB", "w");
 
-    char name[] = "Vincent and Rashmiya";
     fwrite(&name, sizeof(char), sizeof name, psFile);
 
     for (buffer = 21; buffer < 48; buffer++) {
