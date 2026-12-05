@@ -111,55 +111,55 @@
    Address      Content      Description
    0x420044     0x44         grade
 
-   Address      Description      A-attack Content
-   0x420058     name[0]          V
-   0x420059     name[1]          I
-   0x42005a     name[2]          N
-   0x42005b     name[3]          C
-   0x42005c     name[4]          E
-   0x42005d     name[5]          
-   0x42005e     name[6]          &
-   0x42005f     name[7]          
-   0x420060     name[8]          R
-   0x420061     name[9]          A
-   0x420062     name[10]         S
-   0x420063     name[11]         H
-   0x420064     name[12]         \0
-   0x420065     name[13]         A
-   0x420066     name[14]         A
-   0x420067     name[15]         A
-   0x420068     name[16]         A
-   0x420069     name[17]         A
-   0x42006a     name[18]         A
-   0x42006b     name[19]         A
-   0x42006c     name[20]         MOV
-   0x42006d     name[21]         MOV
-   0x42006e     name[22]         MOV
-   0x42006f     name[23]         MOV
-   0x420070     name[24]         ADD
-   0x420071     name[25]         ADD
-   0x420072     name[26]         ADD
-   0x420073     name[27]         ADD
-   0x420074     name[28]         STRB
-   0x420075     name[29]         STRB
-   0x420076     name[30]         STRB
-   0x420077     name[31]         STRB
-   0x420078     name[32]         Branch
-   0x420079     name[33]         Branch
-   0x42007a     name[34]         Branch
-   0x42007b     name[35]         Branch
-   0x42007c     name[36]         A
-   0x42007d     name[37]         A
-   0x42007e     name[38]         A
-   0x42007f     name[39]         A
-   0x420080     name[40]         A
-   0x420081     name[41]         A
-   0x420082     name[42]         A
-   0x420083     name[43]         A
-   0x420084     name[44]         A
-   0x420085     name[45]         A
-   0x420086     name[46]         A
-   0x420087     name[47]         A
+   Address      Description      A-attack      Aplus-attack
+   0x420058     name[0]          V             V
+   0x420059     name[1]          I             i
+   0x42005a     name[2]          N             n
+   0x42005b     name[3]          C             c
+   0x42005c     name[4]          E             e
+   0x42005d     name[5]                        
+   0x42005e     name[6]          &             &
+   0x42005f     name[7]                        
+   0x420060     name[8]          R             R
+   0x420061     name[9]          A             a
+   0x420062     name[10]         S             s
+   0x420063     name[11]         H             h
+   0x420064     name[12]         \0            \0
+   0x420065     name[13]         A             A
+   0x420066     name[14]         A             +
+   0x420067     name[15]         A             
+   0x420068     name[16]         A             i
+   0x420069     name[17]         A             s
+   0x42006a     name[18]         A             
+   0x42006b     name[19]         A             y
+   0x42006c     name[20]         ADR           o
+   0x42006d     name[21]         ADR           u
+   0x42006e     name[22]         ADR           r
+   0x42006f     name[23]         ADR           
+   0x420070     name[24]         MOV           g
+   0x420071     name[25]         MOV           r
+   0x420072     name[26]         MOV           a
+   0x420073     name[27]         MOV           d
+   0x420074     name[28]         STRB          e
+   0x420075     name[29]         STRB          .
+   0x420076     name[30]         STRB          ADR
+   0x420077     name[31]         STRB          ADR
+   0x420078     name[32]         Branch        ADR
+   0x420079     name[33]         Branch        ADR
+   0x42007a     name[34]         Branch        BL
+   0x42007b     name[35]         Branch        BL
+   0x42007c     name[36]         A             BL
+   0x42007d     name[37]         A             BL
+   0x42007e     name[38]         A             Branch
+   0x42007f     name[39]         A             Branch
+   0x420080     name[40]         A             Branch
+   0x420081     name[41]         A             Branch
+   0x420082     name[42]         A             A
+   0x420083     name[43]         A             A
+   0x420084     name[44]         A             A
+   0x420085     name[45]         A             A
+   0x420086     name[46]         A             A
+   0x420087     name[47]         A             A
 
    Offset       Description
    0            saved X19
