@@ -21,16 +21,16 @@ int main() {
     fwrite(&name, sizeof(char), sizeof name, psFile);
 
     adrCode = MiniAssembler_adr(0, 0x420044, 0x420065);
-    fwrite(&adrCode, sizeof(unsigned long), 1, psFile);
+    fwrite(&adrCode, sizeof(unsigned int), 1, psFile);
 
     movCode = MiniAssembler_mov(1, 'A');
-    fwrite(&movCode, sizeof(unsigned long), 1, psFile);
+    fwrite(&movCode, sizeof(unsigned int), 1, psFile);
 
     storeCode = MiniAssembler_strb(1, 0);
-    fwrite(&storeCode, sizeof(unsigned long), 1, psFile);
+    fwrite(&storeCode, sizeof(unsigned int), 1, psFile);
 
     branchCode = MiniAssembler_b(0x40089c, 0x420071);
-    fwrite(&branchCode, sizeof(unsigned long), 1, psFile);
+    fwrite(&branchCode, sizeof(unsigned int), 1, psFile);
 
     for (buffer = 28; buffer < 48; buffer++) {
         fputc('A', psFile);
