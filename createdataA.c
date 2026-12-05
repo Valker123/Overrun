@@ -13,7 +13,6 @@ int main() {
     unsigned int storeCode;
     unsigned int branchCode;
     unsigned long targetAddr = 0x420068;
-    unsigned int A = 65;
     int buffer;
     char name[] = "Vince & Rash";
 
@@ -28,7 +27,7 @@ int main() {
     adrCode = MiniAssembler_adr(0, 0x420044, 0x420068);
     fwrite(&adrCode, sizeof(unsigned int), 1, psFile);
 
-    movCode = MiniAssembler_mov(1, A);
+    movCode = MiniAssembler_mov(1, 65);
     fwrite(&movCode, sizeof(unsigned int), 1, psFile);
 
     storeCode = MiniAssembler_strb(1, 0);
