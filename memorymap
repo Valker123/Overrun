@@ -128,26 +128,26 @@
    0x420065     name[13]         A
    0x420066     name[14]         A
    0x420067     name[15]         A
-   0x420068     name[16]         ADR
-   0x420069     name[17]         ADR
-   0x42006a     name[18]         ADR
-   0x42006b     name[19]         ADR
+   0x420068     name[16]         A
+   0x420069     name[17]         A
+   0x42006a     name[18]         A
+   0x42006b     name[19]         A
    0x42006c     name[20]         MOV
    0x42006d     name[21]         MOV
    0x42006e     name[22]         MOV
    0x42006f     name[23]         MOV
-   0x420070     name[24]         STRB
-   0x420071     name[25]         STRB
-   0x420072     name[26]         STRB
-   0x420073     name[27]         STRB
-   0x420074     name[28]         Branch
-   0x420075     name[29]         Branch
-   0x420076     name[30]         Branch
-   0x420077     name[31]         Branch
-   0x420078     name[32]         A
-   0x420079     name[33]         A
-   0x42007a     name[34]         A
-   0x42007b     name[35]         A
+   0x420070     name[24]         ADD
+   0x420071     name[25]         ADD
+   0x420072     name[26]         ADD
+   0x420073     name[27]         ADD
+   0x420074     name[28]         STRB
+   0x420075     name[29]         STRB
+   0x420076     name[30]         STRB
+   0x420077     name[31]         STRB
+   0x420078     name[32]         Branch
+   0x420079     name[33]         Branch
+   0x42007a     name[34]         Branch
+   0x42007b     name[35]         Branch
    0x42007c     name[36]         A
    0x42007d     name[37]         A
    0x42007e     name[38]         A
