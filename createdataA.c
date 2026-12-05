@@ -8,11 +8,11 @@
 
 int main() {
     FILE* psFile;
-    unsigned long adrCode;
-    unsigned long movCode;
-    unsigned long storeCode;
-    unsigned long branchCode;
-    unsigned long targetAddr = 0x420065;
+    unsigned int adrCode;
+    unsigned int movCode;
+    unsigned int storeCode;
+    unsigned int branchCode;
+    unsigned int targetAddr = 0x420065;
     int buffer;
     char name[] = "Vince & Rash";
 
