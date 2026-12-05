@@ -6,8 +6,6 @@
 #include <stdio.h>
 #include "miniassembler.h"
 
-int grade = 'A+';
-
 
 int main() {
     FILE* psFile;
