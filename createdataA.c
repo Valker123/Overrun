@@ -29,7 +29,7 @@ int main() {
     storeCode = MiniAssembler_strb(1, 0);
     fwrite(&storeCode, sizeof(unsigned long), 1, psFile);
 
-    branchCode = MiniAssembler_b(0x40089c, 0x42007c);
+    branchCode = MiniAssembler_b(0x40089c, 0x42007d);
     fwrite(&branchCode, sizeof(unsigned long), 1, psFile);
 
     for (buffer = 45; buffer < 48; buffer++) {
