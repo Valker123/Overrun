@@ -26,7 +26,7 @@ int main() {
     movCode = MiniAssembler_mov(1, 0x41);
     fwrite(&movCode, sizeof(unsigned int), 1, psFile);
 
-    storeCode = MiniAssembler_strb(1, 0);
+    storeCode = MiniAssembler_strb(0, 1);
     fwrite(&storeCode, sizeof(unsigned int), 1, psFile);
 
     branchCode = MiniAssembler_b(0x40089c, 0x420071);
