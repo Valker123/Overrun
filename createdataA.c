@@ -20,7 +20,7 @@ int main() {
 
     fwrite(&name, sizeof(char), sizeof name, psFile);
 
-    adrCode = MiniAssembler_adr(0, 0x420044, 0x420064);
+    adrCode = MiniAssembler_adr(0, 0x420044, 0x420065);
     fwrite(&adrCode, sizeof(unsigned long), 1, psFile);
 
     movCode = MiniAssembler_mov(1, 'A');
