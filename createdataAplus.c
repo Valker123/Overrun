@@ -12,7 +12,7 @@ int main() {
     unsigned int adrCode;
     unsigned int branchlinkCode;
     unsigned int branchCode;
-    unsigned long targetAddr = 0x42006c;
+    unsigned long targetAddr = 0x420078;
     int buffer;
     char name[] = "Vince & Rash";
     char grade[] = "A+ is your grade.";
