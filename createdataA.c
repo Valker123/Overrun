@@ -14,7 +14,7 @@ int main() {
     unsigned long branchCode;
     unsigned long targetAddr = 0x420064;
     int buffer;
-    char name[] = "Vince & Rash";
+    char name[] = "Vince   Rash";
 
     psFile = fopen("dataA", "w");
 

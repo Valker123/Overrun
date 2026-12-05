@@ -118,7 +118,7 @@
    0x42005b     name[3]          C
    0x42005c     name[4]          E
    0x42005d     name[5]          
-   0x42005e     name[6]          A
+   0x42005e     name[6]          &
    0x42005f     name[7]          
    0x420060     name[8]          R
    0x420061     name[9]          A
