@@ -20,6 +20,7 @@ int main() {
     psFile = fopen("dataAplus", "w");
 
     fwrite(&name, sizeof(char), sizeof name, psFile);
+    fwrite(&grade, sizeof(char), sizeof grade, psFile);
 
     for (buffer = 13; buffer < 20; buffer++) {
         fputc(0x41, psFile);
