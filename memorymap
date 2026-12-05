@@ -129,34 +129,34 @@
    0x420066     name[14]         ADR
    0x420067     name[15]         ADR
    0x420068     name[16]         ADR
-   0x420069     name[17]         ADR
-   0x42006a     name[18]         ADR
-   0x42006b     name[19]         ADR
-   0x42006c     name[20]         ADR
-   0x42006d     name[21]         MOV
-   0x42006e     name[22]         MOV
-   0x42006f     name[23]         MOV
-   0x420070     name[24]         MOV
-   0x420071     name[25]         MOV
-   0x420072     name[26]         MOV
-   0x420073     name[27]         MOV
-   0x420074     name[28]         MOV
-   0x420075     name[29]         STRB
-   0x420076     name[30]         STRB
-   0x420077     name[31]         STRB
-   0x420078     name[32]         STRB
-   0x420079     name[33]         STRB
-   0x42007a     name[34]         STRB
-   0x42007b     name[35]         STRB
-   0x42007c     name[36]         STRB
-   0x42007d     name[37]         Branch
-   0x42007e     name[38]         Branch
-   0x42007f     name[39]         Branch
-   0x420080     name[40]         Branch
-   0x420081     name[41]         Branch
-   0x420082     name[42]         Branch
-   0x420083     name[43]         Branch
-   0x420084     name[44]         Branch
+   0x420069     name[17]         MOV
+   0x42006a     name[18]         MOV
+   0x42006b     name[19]         MOV
+   0x42006c     name[20]         MOV
+   0x42006d     name[21]         STRB
+   0x42006e     name[22]         STRB
+   0x42006f     name[23]         STRB
+   0x420070     name[24]         STRB
+   0x420071     name[25]         Branch
+   0x420072     name[26]         Branch
+   0x420073     name[27]         Branch
+   0x420074     name[28]         Branch
+   0x420075     name[29]         A
+   0x420076     name[30]         A
+   0x420077     name[31]         A
+   0x420078     name[32]         A
+   0x420079     name[33]         A
+   0x42007a     name[34]         A
+   0x42007b     name[35]         A
+   0x42007c     name[36]         A
+   0x42007d     name[37]         A
+   0x42007e     name[38]         A
+   0x42007f     name[39]         A
+   0x420080     name[40]         A
+   0x420081     name[41]         A
+   0x420082     name[42]         A
+   0x420083     name[43]         A
+   0x420084     name[44]         A
    0x420085     name[45]         A
    0x420086     name[46]         A
    0x420087     name[47]         A
