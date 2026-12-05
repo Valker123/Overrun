@@ -21,10 +21,11 @@ int main() {
     fwrite(&name, sizeof(char), sizeof name, psFile);
 
     for (buffer = 13; buffer < 16; buffer++) {
-        fputc('A', psFile);
+        fputc(0x41, psFile);
     }
 
     adrCode = MiniAssembler_adr(0, 0x420044, 0x420068);
+    fprintf(stderr, "adrCode = 0x%08x\n", adrCode);
     fwrite(&adrCode, sizeof(unsigned int), 1, psFile);
 
     movCode = MiniAssembler_mov(1, 65);
