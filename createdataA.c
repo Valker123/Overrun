@@ -37,7 +37,7 @@ int main() {
     }
 
     /*writes the new x30 address into the 48th byte*/
-    fwrite(&targetAddr, sizeof(unsigned long), 8, psFile);
+    fwrite(&targetAddr, sizeof(unsigned long), 1, psFile);
 
     fputc('\n', psFile);
     fclose(psFile);
