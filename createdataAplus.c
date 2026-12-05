@@ -17,7 +17,7 @@ int main() {
     int buffer;
     char name[] = "Vince & Rash";
 
-    psFile = fopen("dataA", "w");
+    psFile = fopen("dataAplus", "w");
 
     fwrite(&name, sizeof(char), sizeof name, psFile);
 
