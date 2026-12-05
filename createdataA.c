@@ -20,7 +20,7 @@ int main() {
 
     fwrite(&name, sizeof(char), sizeof name, psFile);
 
-    for (buffer = 13; buffer < 10; buffer++) {
+    for (buffer = 13; buffer < 20; buffer++) {
         fputc(0x41, psFile);
     }
 
