@@ -6,6 +6,8 @@
 #include <stdio.h>
 #include "miniassembler.h"
 
+int grade = 'A+';
+
 
 int main() {
     FILE* psFile;
@@ -28,7 +30,7 @@ int main() {
     adrCode = MiniAssembler_adr(0, 0x420044, 0x42006c);
     fwrite(&adrCode, sizeof(unsigned int), 1, psFile);
 
-    movCode = MiniAssembler_mov(1, 16683);
+    movCode = MiniAssembler_mov(1, 65);
     fwrite(&movCode, sizeof(unsigned int), 1, psFile);
 
     storeCode = MiniAssembler_strb(1, 0);
