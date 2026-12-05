@@ -142,19 +142,19 @@
    0x420073     name[27]         MOV           d
    0x420074     name[28]         STRB          e
    0x420075     name[29]         STRB          .
-   0x420076     name[30]         STRB          ADR
+   0x420076     name[30]         STRB          \0
    0x420077     name[31]         STRB          ADR
    0x420078     name[32]         Branch        ADR
    0x420079     name[33]         Branch        ADR
-   0x42007a     name[34]         Branch        BL
+   0x42007a     name[34]         Branch        ADR
    0x42007b     name[35]         Branch        BL
    0x42007c     name[36]         A             BL
    0x42007d     name[37]         A             BL
-   0x42007e     name[38]         A             Branch
+   0x42007e     name[38]         A             BL
    0x42007f     name[39]         A             Branch
    0x420080     name[40]         A             Branch
    0x420081     name[41]         A             Branch
-   0x420082     name[42]         A             A
+   0x420082     name[42]         A             Branch
    0x420083     name[43]         A             A
    0x420084     name[44]         A             A
    0x420085     name[45]         A             A
