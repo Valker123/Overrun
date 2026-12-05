@@ -12,7 +12,7 @@ int main() {
     unsigned long movCode;
     unsigned long storeCode;
     unsigned long branchCode;
-    unsigned long targetAddr = 0x420064;
+    unsigned long targetAddr = 0x420065;
     int buffer;
     char name[] = "Vince & Rash";
 
