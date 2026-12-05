@@ -17,7 +17,7 @@ int main() {
     char name[] = "Vince & Rash";
 
     psFile = fopen("dataA", "w");
-1
+
     fwrite(&name, sizeof(char), sizeof name, psFile);
 
     adrCode = MiniAssembler_adr(0, 0x420044, 0x420064);
